@@ -34,7 +34,7 @@
   },
   "files": [
     "dist",
-    "skills",
+    "SKILL.md",
     "README.md",
     "LICENSE"
   ],

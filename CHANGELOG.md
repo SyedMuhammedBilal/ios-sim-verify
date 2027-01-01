@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Initial `ios-sim-verify` CLI and installable agent skill for iOS Simulator verification.
+- Initial `ios-sim-verify` CLI and installable agent skill (`SKILL.md`) for iOS Simulator verification.
 - Commands: `doctor`, `list`, `boot`, `screenshot`, `logs`, `run`, `init`, and `cleanup`.
 - Dependency-injected command runner around `xcrun simctl`, `xcodebuild`, and optional `maestro`.
 - Project-local skill scaffolding via `init` using the Launch / Doctor / Drive / Evidence / Cleanup feature-map standard.

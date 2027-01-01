@@ -61,7 +61,7 @@ Paste `summary.md` into a pull request comment:
 
 ## Agent skill
 
-`skills/ios-sim-verify/SKILL.md` tells Claude Code, Cursor, and Codex how to run the CLI, capture evidence, and clean up without deleting proof.
+`SKILL.md` tells Claude Code, Cursor, and Codex how to run the CLI, capture evidence, and clean up without deleting proof.
 
 ```bash
 npx skills add SyedMuhammedBilal/ios-sim-verify

@@ -21,8 +21,14 @@ describe("package contract", () => {
     assert.equal(pkg.version, "0.1.0");
     assert.equal(pkg.type, "module");
     assert.equal(pkg.bin["ios-sim-verify"], "dist/cli.js");
-    assert.deepEqual(pkg.files, ["dist", "skills", "README.md", "LICENSE"]);
+    assert.deepEqual(pkg.files, ["dist", "SKILL.md", "README.md", "LICENSE"]);
     assert.equal(pkg.engines.node, ">=20");
     assert.equal(pkg.dependencies, undefined);
+  });
+
+  it("ships the public agent skill at the repository root", async () => {
+    const skill = await readFile(join(repoRoot, "SKILL.md"), "utf8");
+    assert.match(skill, /^---\nname: ios-sim-verify\n/m);
+    assert.match(skill, /description:/);
   });
 });
