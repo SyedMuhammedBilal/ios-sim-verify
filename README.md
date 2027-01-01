@@ -4,6 +4,14 @@ Verify native iOS, React Native, and Expo apps on Apple's iOS Simulator, then ke
 
 Coding agents can launch an app, but they still need a scripted way to boot a simulator, drive a user path, and attach evidence to a pull request. `ios-sim-verify` is that loop: a zero-dependency TypeScript CLI plus an installable agent skill for Claude Code, Cursor, and Codex. The verification skill follows Lauren Tan's `create-verification-skill` pattern: Launch, Doctor, Drive, Evidence, Cleanup, and a feature map.
 
+## Demo
+
+![Terminal showing ios-sim-verify doctor, boot, screenshot, and init commands with their output on macOS](docs/assets/cli-demo.png)
+
+![ios-sim-verify boot and screenshot terminal output beside the captured iOS 27.0 Simulator home screen](docs/assets/simulator-preview.png)
+
+Captured on macOS using an iOS 27.0 Simulator and ios-sim-verify 0.1.0.
+
 ## Quickstart
 
 Requires Node.js 20+. Simulator commands require macOS with Xcode.
